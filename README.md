@@ -31,4 +31,4 @@ npm run dev
 
 ## 🚀 Demo
 
-Check out the live app here: [Demo](https://mern-thinkboard-wabi.onrender.com/)
+Check out the live app here: [Demo](https://mern-thinkboard-0qly.onrender.com/)
